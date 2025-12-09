@@ -1,2 +1,2 @@
-# -personal-loan-prediction
+# loan-prediction
 Predicting Personal Loan Acceptance using Logistic Regression
